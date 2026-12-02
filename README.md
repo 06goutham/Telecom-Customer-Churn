@@ -1,4 +1,5 @@
-1. Overall project workflow
+##Overall project workflow
+
 Step 1: Data Collection
 Collect telecom customer dataset (CSV / Excel)
 
